@@ -1,0 +1,22 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+streamlit = "*"
+langchain = "*"
+langchain-community = "*"
+langchain-groq = "*"
+langchain-openai = "*"
+python-dotenv = "*"
+bs4 = "*"
+pypdf = "*"
+unstructured = "*"
+fake-useragent = "*"
+youtube_transcript_api ="*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
